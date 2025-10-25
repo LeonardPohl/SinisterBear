@@ -11,3 +11,5 @@
 - Add ESPCam and use Eye.lookAt(x,y,z,speed) to follow detected persons
 - might not be able to run this entire code, so maybe serial comms to the esp that does the servo control 
 
+### Source
+- https://github.com/ManlyMorgan/Animatronic-Eye
